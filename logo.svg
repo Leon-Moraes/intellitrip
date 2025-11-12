@@ -1,0 +1,59 @@
+<svg width="220" height="70" viewBox="0 0 220 70" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f9ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffa726;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Fundo com sombra -->
+  <rect x="5" y="5" width="210" height="60" rx="30" fill="rgba(255,255,255,0.15)" filter="url(#glow)"/>
+  
+  <!-- Círculo principal -->
+  <circle cx="35" cy="35" r="25" fill="rgba(255,255,255,0.2)" stroke="#ffffff" stroke-width="2"/>
+  
+  <!-- Globo estilizado -->
+  <circle cx="35" cy="35" r="18" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.9"/>
+  
+  <!-- Meridianos -->
+  <path d="M 17 35 Q 35 20 53 35 Q 35 50 17 35" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.7"/>
+  <path d="M 35 17 Q 40 35 35 53 Q 30 35 35 17" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.7"/>
+  <line x1="17" y1="35" x2="53" y2="35" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Avião com trilha -->
+  <g transform="rotate(-20 35 35)">
+    <path d="M 48 30 L 53 32 L 51 34 L 49 33 L 47 35 L 45 33 L 48 30 Z" fill="url(#accentGradient)" filter="url(#glow)"/>
+    <path d="M 40 31 Q 45 31.5 48 30" stroke="url(#accentGradient)" stroke-width="1.5" opacity="0.6" fill="none"/>
+  </g>
+  
+  <!-- Pontos de destino brilhantes -->
+  <circle cx="25" cy="25" r="2.5" fill="#ff6b6b" filter="url(#glow)"/>
+  <circle cx="45" cy="28" r="2.5" fill="#ffa726" filter="url(#glow)"/>
+  <circle cx="28" cy="45" r="2.5" fill="#42a5f5" filter="url(#glow)"/>
+  
+  <!-- Texto Intellitrip com sombra -->
+  <text x="75" y="30" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" filter="url(#glow)">
+    Intelli
+  </text>
+  <text x="75" y="50" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="300" fill="#ffffff" opacity="0.9">
+    trip
+  </text>
+  
+  <!-- Ícone de bússola -->
+  <g transform="translate(180, 20)">
+    <circle cx="8" cy="8" r="8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.7"/>
+    <path d="M 8 3 L 10 8 L 8 13 L 6 8 Z" fill="#ff6b6b" opacity="0.8"/>
+    <circle cx="8" cy="8" r="1.5" fill="#ffffff"/>
+  </g>
+</svg>

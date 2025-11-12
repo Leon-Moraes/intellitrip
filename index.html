@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intellitrip - Planejador de Viagens Inteligente</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="logo-favicon.svg">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <img src="logo.svg" alt="Intellitrip Logo" class="logo">
+            </div>
+            <p><i class="fas fa-sparkles"></i> Sua próxima aventura começa aqui <i class="fas fa-sparkles"></i></p>
+        </header>
+
+        <form id="travelForm" class="travel-form">
+            <div class="form-section">
+                <h2><i class="fas fa-asterisk required-icon"></i> Informações Obrigatórias</h2>
+                
+                <div class="form-group">
+                    <label for="origin" class="required-label">De onde você está saindo? <span class="required">*</span></label>
+                    <input type="text" id="origin" placeholder="Digite sua cidade..." required autocomplete="off">
+                    <div id="originSuggestions" class="suggestions-dropdown"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="company" class="required-label">Companhia <span class="required">*</span></label>
+                    <select id="company" required>
+                        <option value="">Selecione...</option>
+                        <option value="sozinho">🧑 Sozinho</option>
+                        <option value="casal">💑 Casal</option>
+                        <option value="amigos">👥 Amigos</option>
+                        <option value="familia">👨‍👩‍👧‍👦 Família</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration" class="required-label">Duração da viagem <span class="required">*</span></label>
+                    <div class="slider-container">
+                        <input type="range" id="duration" min="1" max="30" value="7">
+                        <span id="durationValue">7 dias</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required-label">Orçamento <span class="required">*</span></label>
+                    <div class="budget-options">
+                        <div class="budget-type-selector">
+                            <label class="budget-type-label">
+                                <input type="radio" name="budgetType" value="preset" checked>
+                                <span>Faixas de orçamento</span>
+                            </label>
+                            <label class="budget-type-label">
+                                <input type="radio" name="budgetType" value="custom">
+                                <span>Valor personalizado</span>
+                            </label>
+                        </div>
+                        
+                        <div id="presetBudget" class="budget-section active">
+                            <div class="radio-group">
+                                <label class="budget-option"><input type="radio" name="budget" value="baixo" checked> <span class="budget-label">Baixo</span> <span class="budget-hint">até R$ 5.000</span></label>
+                                <label class="budget-option"><input type="radio" name="budget" value="medio"> <span class="budget-label">Médio</span> <span class="budget-hint">R$ 5.000 - R$ 15.000</span></label>
+                                <label class="budget-option"><input type="radio" name="budget" value="alto"> <span class="budget-label">Alto</span> <span class="budget-hint">acima de R$ 15.000</span></label>
+                            </div>
+                        </div>
+                        
+                        <div id="customBudget" class="budget-section">
+                            <div class="custom-budget-container">
+                                <select id="currency" class="currency-select">
+                                    <option value="BRL">R$ (Real)</option>
+                                    <option value="USD">$ (Dólar)</option>
+                                    <option value="EUR">€ (Euro)</option>
+                                    <option value="GBP">£ (Libra)</option>
+                                </select>
+                                <input type="text" id="customBudgetValue" placeholder="0,00" class="custom-input money-input" disabled>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2><i class="fas fa-heart optional-icon"></i> Preferências (Opcional)</h2>
+                
+                <div class="form-group">
+                    <label for="transportMode">Meio de transporte preferido</label>
+                    <select id="transportMode">
+                        <option value="qualquer">Qualquer</option>
+                        <option value="aviao">✈️ Avião</option>
+                        <option value="carro">🚗 Carro</option>
+                        <option value="onibus">🚌 Ônibus</option>
+                        <option value="trem">🚆 Trem</option>
+                        <option value="navio">🚢 Navio/Cruzeiro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Tipo de experiência</label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" value="praia"> <i class="fas fa-umbrella-beach"></i> Praia</label>
+                        <label><input type="checkbox" value="neve"> <i class="fas fa-snowflake"></i> Neve</label>
+                        <label><input type="checkbox" value="cidade"> <i class="fas fa-city"></i> Cidade</label>
+                        <label><input type="checkbox" value="museu"> <i class="fas fa-university"></i> Museu</label>
+                        <label><input type="checkbox" value="aventura"> <i class="fas fa-mountain"></i> Aventura</label>
+                        <label><input type="checkbox" value="gastronomia"> <i class="fas fa-utensils"></i> Gastronomia</label>
+                        <label><input type="checkbox" value="natureza"> <i class="fas fa-tree"></i> Natureza</label>
+                        <label><input type="checkbox" value="historia"> <i class="fas fa-landmark"></i> História</label>
+                        <label><input type="checkbox" value="vida-noturna"> <i class="fas fa-cocktail"></i> Vida Noturna</label>
+                        <label><input type="checkbox" value="relaxamento"> <i class="fas fa-spa"></i> Relaxamento</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="month">Mês preferido</label>
+                    <select id="month">
+                        <option value="flexivel">Flexível</option>
+                        <option value="janeiro">Janeiro</option>
+                        <option value="fevereiro">Fevereiro</option>
+                        <option value="marco">Março</option>
+                        <option value="abril">Abril</option>
+                        <option value="maio">Maio</option>
+                        <option value="junho">Junho</option>
+                        <option value="julho">Julho</option>
+                        <option value="agosto">Agosto</option>
+                        <option value="setembro">Setembro</option>
+                        <option value="outubro">Outubro</option>
+                        <option value="novembro">Novembro</option>
+                        <option value="dezembro">Dezembro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="languages">Idiomas que você fala</label>
+                    <select id="languages" multiple class="languages-select">
+                        <option value="portugues">🇧🇷 Português</option>
+                        <option value="ingles">🇺🇸 Inglês</option>
+                        <option value="espanhol">🇪🇸 Espanhol</option>
+                        <option value="frances">🇫🇷 Francês</option>
+                        <option value="italiano">🇮🇹 Italiano</option>
+                        <option value="alemao">🇩🇪 Alemão</option>
+                        <option value="japones">🇯🇵 Japonês</option>
+                        <option value="chines">🇨🇳 Chinês</option>
+                        <option value="russo">🇷🇺 Russo</option>
+                        <option value="arabe">🇸🇦 Árabe</option>
+                    </select>
+                    <small>Segure Ctrl/Cmd para selecionar múltiplos idiomas</small>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                <i class="fas fa-search"></i> Encontrar Destinos
+            </button>
+        </form>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Buscando os melhores destinos para você...</p>
+        </div>
+
+        <div id="results" class="results hidden">
+            <div class="results-header">
+                <h2>Destinos Recomendados</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="budget">Orçamento</button>
+                    <button class="filter-btn" data-filter="rating">Avaliação</button>
+                </div>
+            </div>
+            <div id="destinationCards" class="destination-cards"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

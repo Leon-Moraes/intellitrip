@@ -1,0 +1,45 @@
+PROMPTS UTILIZADOS NO PROJETO INTELLITRIP
+==========================================
+
+1. "Crie um prompt eficiente com o objetivo de criar um planejador de viagens, onde a pessoa possa ter destinos recomendados com base em informações como: quantidade de dias, gosto (praia, ou neve, ou cidade, ou museu), orçamento, se vai em casal, sozinho ou com amigos. O parâmetro de mês será opcional, pois se a pessoa quiser viajar neste mês, você pode recomendar, senão, se a pessoa tiver flexibilidade, você pode recomendar o melhor mês."
+
+2. "Enriqueça o prompt gerado, adicionando o parâmetro de línguas faladas como opcional."
+
+3. "Enriqueça esse prompt para que seja um pedido de geração de um Frontend, onde o usuário poderá preencher todas essas informações e visualizar or resultado. A interface deve ser bonita, responsiva e com boa usabilidade. Também retorna a avaliação do lugar a partir da opinião de turistas. No retorno, também quero que venha os melhores bairros onde se hospedar no destino sugerido"
+
+4. "Crie um frontend completo e responsivo para um planejador de viagens inteligente. A aplicação deve ter uma interface bonita, intuitiva e funcional que permita aos usuários inserir suas preferências e visualizar recomendações personalizadas de destinos."
+
+5. "Enriqueça esse prompt na opção preferências, e torne essa informação opcional. Também sugira um roteiro no destino, e traga a melhor opção de transporte, exemplo: alugar carro, ou utilizar transporte público, ou outra opção que você achar interessante"
+
+6. "Enriqueça esse prompt para que seja um pedido de geração de um Frontend, onde o usuário poderá preencher todas essas informações e visualizar or resultado. A interface deve ser bonita, responsiva e com boa usabilidade. Também retorna a avaliação do lugar a partir da opinião de turistas. No retorno, também quero que venha os melhores bairros onde se hospedar no destino sugerido"
+
+7. "Abra o arquivo index.html em outra aba para eu visualizar o resultado do seu trabalho"
+
+8. "Faça uma alteração no sistema, onde seja visível ao usuário o que é um orçamento baixo, médio e alto. O campo do orçamento que está livre, deixe formatado para dinheiro e o usuário precisa poder escolher a moeda. Outro campo importante, é de onde o usuário está saindo. Qual o meio de transporte ele quer para chegar no destino. O campo do idioma, o ideal é que seja um combobox para o usuário selecionar. Também quer oque você sugira 10 nomes para a minha plataforma."
+
+9. "O nome do nosso produto é Intellitrip. Faça um logo bonito, que represente bem a vontade de viajar e conhecer novos lugares."
+
+10. "Adicionei o logo no site, conforme você achar melhor. E ao terminar de ajustar o site, abra-o em outra aba"
+
+11. "Ajuste o logo, pois não está se destacando, em razão da cor do background. Ao selecionar um orçamento, também está difícil de ler, por conta da cor das letras. Ajuste, conforme você achar necessário, para deixar o site com uma melhor visualização e bonito. você tem liberdade para criar outro logo, se achar interessante. Também quero que fique evidente quais campos são obrigatórios e quais não são. No campo de onde você está saindo, ter um auto complete, para carregar informações, conforme o usuário for digitando. No campo orçamento, deixar de uma forma que permita que o usuário escolha entre orçamento baixo, médio, alto OU preencha manualmente. Caso uma opção seja escolhida, a outra deverá ser desabilitada. Da forma que está hoje, o usuário pode selecionar baixo por exemplo, e ainda preencher, o que pode tornar confuso o uso. Se você achar interessante, mude a ordem dos campos, para tornar a experiência do usuário ainda melhor e mais fluida."
+
+12. "Acredito que você não esteja considerando os parâmetros para gerar os resultados. Use todos os parâmetros como insights para sugerir destinos. Você está trazendo Santorini em todas as sugestões. Ajuste isso"
+
+13. "Quando finalizar os ajustes, abra em uma nova guia"
+
+14. "Ajuste o seu filtro de destinos, pois ao que parece, você não está considerando os parâmetros. Exemplo: coloquei que gosto de neve, e você retornou Santorini - Grécia. Grécia está vindo em todos os seus resultados, ajuste o seu filtro e o faça conforme os parâmetros que o usuário informar"
+
+15. "Ajuste o seu filtro de destinos, pois ao que parece, você não está considerando os parâmetros. Exemplo: coloquei que gosto de neve, e você retornou Santorini - Grécia. Grécia está vindo em todos os seus resultados, ajuste o seu filtro e o faça conforme os parâmetros que o usuário informar. Com os ajustes realizados, abra o novo site em uma nova guia"
+
+16. "O filtro de lugar que você está saindo parou de funcionar. Ajuste o filtro pois o auto complete não está funcionando e quando terminar, abra em outra aba"
+
+17. "Gere um txt com todos os prompts que eu utilizei e zipe esses txt com todos os arquivos que você me gerou"
+
+RESUMO DO PROJETO:
+==================
+- Nome: Intellitrip
+- Tipo: Planejador de Viagens Inteligente
+- Tecnologias: HTML, CSS, JavaScript (Vanilla)
+- Funcionalidades: Formulário responsivo, filtros inteligentes, autocomplete, sistema de orçamento, recomendações personalizadas
+- Destinos: Santorini, Tóquio, Patagônia, Bariloche, Paris, Fernando de Noronha
+- Características: Interface moderna, gradientes, animações, responsivo mobile-first

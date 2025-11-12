@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molde Saia Godê</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .medidas { background: #f0f0f0; padding: 15px; margin: 20px 0; border-radius: 5px; }
+        svg { border: 1px solid #ccc; margin: 20px 0; }
+        .instrucoes { background: #e8f4fd; padding: 15px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Molde Saia Godê</h1>
+    
+    <div class="medidas">
+        <h3>Medidas Utilizadas:</h3>
+        <ul>
+            <li>Cintura: 84 cm</li>
+            <li>Comprimento: 100 cm</li>
+            <li>Quadril: 110 cm</li>
+        </ul>
+    </div>
+
+    <h3>Molde (Escala 1:10)</h3>
+    <svg width="600" height="400" viewBox="0 0 600 400">
+        <!-- Círculo externo (barra da saia) -->
+        <circle cx="300" cy="50" r="130" fill="none" stroke="#2196F3" stroke-width="2" stroke-dasharray="5,5"/>
+        
+        <!-- Círculo interno (cintura) -->
+        <circle cx="300" cy="50" r="27" fill="none" stroke="#FF5722" stroke-width="3"/>
+        
+        <!-- Linhas de referência -->
+        <line x1="300" y1="50" x2="300" y2="180" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+        <line x1="173" y1="50" x2="427" y2="50" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+        
+        <!-- Medidas -->
+        <text x="310" y="115" font-size="12" fill="#2196F3">100cm</text>
+        <text x="340" y="45" font-size="12" fill="#FF5722">84cm</text>
+        
+        <!-- Seta indicando o raio -->
+        <line x1="300" y1="50" x2="427" y2="50" stroke="#FF5722" stroke-width="2" marker-end="url(#arrowhead)"/>
+        
+        <!-- Definição da seta -->
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#FF5722"/>
+            </marker>
+        </defs>
+        
+        <!-- Legenda -->
+        <text x="50" y="320" font-size="14" font-weight="bold">Legenda:</text>
+        <line x1="50" y1="340" x2="80" y2="340" stroke="#FF5722" stroke-width="3"/>
+        <text x="90" y="345" font-size="12">Linha da cintura (raio: 13,4cm)</text>
+        <line x1="50" y1="360" x2="80" y2="360" stroke="#2196F3" stroke-width="2" stroke-dasharray="5,5"/>
+        <text x="90" y="365" font-size="12">Linha da barra (raio: 113,4cm)</text>
+    </svg>
+
+    <div class="instrucoes">
+        <h3>Instruções para Corte:</h3>
+        <ol>
+            <li><strong>Raio da cintura:</strong> 13,4 cm (circunferência de 84cm ÷ 2π)</li>
+            <li><strong>Raio da barra:</strong> 113,4 cm (raio da cintura + comprimento)</li>
+            <li><strong>Tecido necessário:</strong> Aproximadamente 2,3m x 2,3m</li>
+            <li>Dobre o tecido em 4 partes</li>
+            <li>Marque o centro como ponto de referência</li>
+            <li>Use um barbante ou fita métrica para traçar os círculos</li>
+            <li>Corte primeiro o círculo maior, depois o menor</li>
+            <li>Adicione 2cm de costura na cintura e 3cm na barra</li>
+        </ol>
+    </div>
+
+    <div class="medidas">
+        <h3>Quantidade de Tecido Necessária:</h3>
+        <p><strong>Metragem:</strong> 2,40m x 2,40m (mínimo)</p>
+        <p><strong>Largura do tecido:</strong> Se o tecido tiver 1,50m de largura, você precisará de 4,80m de comprimento</p>
+        <p><strong>Margem de segurança:</strong> Sempre adicione 20cm extras para ajustes</p>
+    </div>
+
+    <div class="instrucoes">
+        <h3>Tecidos Ideais para Saia Godê:</h3>
+        <h4>🌟 Mais Recomendados:</h4>
+        <ul>
+            <li><strong>Viscose:</strong> Caimento fluido, confortável, boa para iniciantes</li>
+            <li><strong>Crepe:</strong> Elegante, não amassa facilmente, excelente caimento</li>
+            <li><strong>Chiffon:</strong> Leve e esvoaçante, ideal para ocasiões especiais</li>
+        </ul>
+        
+        <h4>✅ Boas Opções:</h4>
+        <ul>
+            <li><strong>Algodão:</strong> Fácil de costurar, durável, boa para uso diário</li>
+            <li><strong>Linho:</strong> Fresco, natural, ideal para verão</li>
+            <li><strong>Seda:</strong> Luxuosa, caimento perfeito, mais cara</li>
+        </ul>
+        
+        <h4>⚠️ Evitar:</h4>
+        <ul>
+            <li><strong>Tecidos muito rígidos:</strong> Não criam o movimento característico do godê</li>
+            <li><strong>Malhas grossas:</strong> Podem ficar volumosas demais</li>
+            <li><strong>Tecidos com elastano:</strong> Podem deformar o molde circular</li>
+        </ul>
+    </div>
+
+    <div class="medidas">
+        <h3>Cálculos Utilizados:</h3>
+        <p><strong>Raio da cintura:</strong> 84cm ÷ (2 × π) = 13,4cm</p>
+        <p><strong>Raio da barra:</strong> 13,4cm + 100cm = 113,4cm</p>
+        <p><strong>Godê completo:</strong> Círculo de 360°</p>
+        <p><strong>Área total do tecido:</strong> 2,27m × 2,27m = 5,15m²</p>
+    </div>
+</body>
+</html>
